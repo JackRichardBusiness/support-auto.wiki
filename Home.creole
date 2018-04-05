@@ -1,5 +1,5 @@
 Welcome to the support-auto wiki!
-This project is based on the googlevoice library on GitHub. This project logs in to your Google account (will not work if not Google Voice-activated) and constantly checks for new messages. Then, the sender will be messaged depending on what _grouping_ it is in. 
+This project is based on the googlevoice library on GitHub. This project logs in to your Google account (will not work if not Google Voice-activated) and constantly checks for new messages. Then, the sender will be messaged depending on what //grouping// it is in. 
 
 A conversation might go like this (if Person A is the sender and Person B is the program):
 
