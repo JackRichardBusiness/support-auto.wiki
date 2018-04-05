@@ -1,0 +1,24 @@
+Welcome to the support-auto wiki!
+This project is based on the googlevoice library on GitHub. This project logs in to your Google account (will not work if not Google Voice-activated) and constantly checks for new messages. Then, the sender will be messaged depending on what _grouping_ it is in. 
+
+A conversation might go like this (if Person A is the sender and Person B is the program):
+
+A: Hello?
+
+B: Hi! You have been added to the waiting room. Please wait.
+
+B: Hello, I am Fred with ABC Technologies, how can I help? (a random name that you can program printed)
+
+A: I need help with my ABC account.
+
+B: Alright, so, what is the issue? (logs issue in a file)
+
+A: I can't sign in. (searches solutions/ folder for answers)
+
+B: Have you tried using Google Chrome?
+
+A: Thanks! That worked!
+
+B: Have a nice day!
+
+
